@@ -2,10 +2,10 @@
 session_start();
 
 // Database Connection
-$host = "sql202.infinityfree.com";
-$user = "if0_41312072";
-$pass = "v49q1KMcDgmlaSV";
-$db   = "if0_41312072_tradenest_db"; 
+$host = "";
+$user = "";
+$pass = "";
+$db   = ""; 
 
 $conn = new mysqli($host, $user, $pass, $db);
 
@@ -27,4 +27,5 @@ if (isset($_SESSION['user_id'])) {
 function formatPrice($price) {
     return "Rs. " . number_format($price);
 }
+
 ?>
